@@ -1,0 +1,14 @@
+[
+  {
+    "id": "g-actor-1",
+    "name": "Sarah Tech",
+    "spec": "28yo female, soft features, brown hair, coffee-shop vibe",
+    "expected": { "min_variants": 12, "min_identity_pairwise": 0.65 }
+  },
+  {
+    "id": "g-actor-2",
+    "name": "Maya Dev",
+    "spec": "29yo Latina, curly dark hair, warm eyes, indie developer + coffee-shop entrepreneur",
+    "expected": { "min_variants": 12, "min_identity_pairwise": 0.65 }
+  }
+]
